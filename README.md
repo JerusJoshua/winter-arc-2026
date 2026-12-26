@@ -37,3 +37,5 @@ cc -std=c11 -Wall -Wextra voltage_summary.c -o voltage_summary
 ## Credit
 
 AI assistance was used to draft the programs and documentation. Review, run and adapt the examples. Add your actual course certificates, project demo and activity results when available.
+
+[30 accepted LeetCode practice problems](LEETCODE.md)
